@@ -1,0 +1,7 @@
+node_modules/
+coding-questions-app/node_modules/
+coding-questions-app/client/node_modules/
+.env
+.DS_Store
+dist/
+build/
